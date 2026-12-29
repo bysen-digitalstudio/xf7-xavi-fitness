@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23f2622a' stroke-width='7'/%3E%3C/svg%3E">
+<title>XF7 Xavi Fitness · Demo no oficial</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--n:#0d0e10;--c:#181a1d;--g:#25282c;--w:#fff;--o:#ff4d12;--m:#a7adb4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--n);color:var(--w);font:400 1.05rem/1.6 Barlow,Arial,sans-serif;overflow-x:hidden}
+h1,h2,h3,.logo{font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:900;line-height:.92}
+h2{font-size:clamp(2.8rem,7vw,5.5rem);margin-bottom:1.5rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--o);outline-offset:4px}
+.aviso{background:var(--o);color:#000;text-align:center;font-weight:600;font-size:.85rem;padding:.35rem 1rem}
+header{position:sticky;top:0;z-index:5;background:var(--n);border-bottom:1px solid var(--g);display:flex;justify-content:space-between;align-items:center;padding:.8rem 5vw}
+.logo{font-size:2rem;text-decoration:none}
+nav{display:flex;gap:2rem}
+nav a{text-decoration:none;font-weight:600;border-bottom:3px solid transparent;transition:border-color .2s}
+nav a:hover{border-color:var(--o)}
+#menu{display:none;background:none;border:2px solid var(--m);color:var(--w);padding:.4rem .9rem;font:600 1rem Barlow,sans-serif}
+section{padding:6rem 5vw}
+.btn{display:inline-block;background:var(--o);color:#000;font-weight:600;text-decoration:none;padding:1rem 1.8rem;border:2px solid var(--o);clip-path:polygon(8% 0,100% 0,92% 100%,0 100%);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-3px);background:#fff}
+.btn:active{transform:scale(.96)}
+.hero{min-height:85vh;display:flex;flex-direction:column;justify-content:center;gap:2rem}
+h1{font-size:clamp(3.8rem,13vw,11rem)}
+.barra{display:flex;align-items:center;justify-content:center;height:150px}
+.barra::before,.barra::after{content:"";height:14px;flex:1;background:linear-gradient(#e8ebee,#6b7178)}
+.d{width:clamp(16px,3vw,34px);height:var(--h);background:var(--o);border-radius:5px;margin:0 2px;animation:carga .7s cubic-bezier(.2,.9,.3,1.2) var(--t) both;transform:translateY(var(--y,0))}
+.d.k{background:#3a3e44;border:2px solid var(--m)}
+.eje{width:34vw;height:14px;background:repeating-linear-gradient(90deg,#8d939a 0 3px,#c9ced3 3px 6px)}
+@keyframes carga{from{opacity:0;translate:var(--x) 0}}
+.filo{background:var(--c)}
+.val{border-top:2px solid var(--g)}
+.val summary{font:900 clamp(2rem,5vw,3.5rem) 'Big Shoulders Display',Impact,sans-serif;cursor:pointer;padding:1rem 0;list-style:none;transition:color .2s,padding .2s}
+.val summary:hover,.val[open] summary{color:var(--o);padding-left:1rem}
+.val p{padding:0 1rem 1.5rem;max-width:60ch;color:var(--m)}
+.nota{color:var(--m);font-size:.9rem;margin-top:1.5rem;max-width:65ch}
+.pend{border:2px dashed var(--m);padding:2rem;max-width:760px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.foto{aspect-ratio:4/5;border:0;color:var(--w);font:900 2rem 'Big Shoulders Display',Impact,sans-serif;cursor:pointer;background:repeating-linear-gradient(135deg,var(--g) 0 18px,var(--c) 18px 36px) center/cover;transition:filter .2s,transform .2s}
+.foto:hover{transform:scale(1.02);filter:brightness(1.3)}
+dialog{margin:auto;background:var(--n);color:var(--w);border:2px solid var(--o);padding:1rem;width:min(92vw,640px)}
+dialog::backdrop{background:#000d}
+dialog img{display:block;max-width:100%;max-height:65vh;margin:0 auto 1rem}
+.contacto{background:var(--o);color:#000}
+.contacto .btn{background:#000;color:#fff;border-color:#000;margin-top:1.5rem}
+footer{padding:2rem 5vw;color:var(--m);font-size:.9rem}
+.r{opacity:0;transform:translateX(-30px);transition:.6s}.r.v{opacity:1;transform:none}
+@media(max-width:700px){#menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--c);padding:1.5rem 5vw;flex-direction:column}nav.on{display:flex}section{padding-block:4rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.r{opacity:1;transform:none}}
+
+/* v2 */
+:root{--n:#16191d;--c:#232930;--g:#38414b;--m:#b9c0c7;--o:#ff7a1a;--gr:linear-gradient(100deg,#ff8a1f,#f2622a 50%,#d93a36)}
+.aviso{background:#0f1114;color:var(--w);border-bottom:2px solid;border-image:var(--gr) 1}
+header{background:#16191de6;backdrop-filter:blur(10px)}
+nav a:hover{border-image:var(--gr) 1}
+section{position:relative;padding-block:7rem 9rem}
+section>*:not(.ola,.disco){position:relative;z-index:2}
+.btn,.d:not(.k){background:var(--gr)}
+.btn{border:0;background-size:180%;transition:transform .25s,background-position .4s,box-shadow .25s}
+.btn:hover{background:var(--gr);background-size:180%;background-position:100%;box-shadow:0 8px 24px #f2622a55}
+.sec{display:inline-block;margin-left:1.5rem;font-weight:600;text-underline-offset:6px}
+.hero{overflow:hidden;gap:1.6rem;background:radial-gradient(ellipse at 85% 25%,#f2622a30,transparent 55%),radial-gradient(ellipse at 0 100%,#5b6b7c55,transparent 60%),var(--n)}
+.hero::before{content:"XF7";position:absolute;right:-3vw;top:4%;font:900 38vw/1 'Big Shoulders Display',Impact,sans-serif;color:transparent;-webkit-text-stroke:2px #ffffff14;translate:0 calc(var(--s,0)*.18px)}
+.hero::after{content:"";position:absolute;right:6vw;top:14%;width:min(34vw,430px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,transparent 17%,#8d969f 18% 21%,#2b3138 22% 45%,#56616c 46% 47%,#2b3138 48% 62%,transparent 63%),conic-gradient(from 20deg,#ff8a1f,#d93a36,#38414b 45%,#38414b 70%,#ff8a1f);box-shadow:0 30px 80px #0008;translate:0 calc(var(--s,0)*-.12px);rotate:calc(var(--s,0)*.15deg)}
+h1 span{display:block;animation:sube .8s cubic-bezier(.2,.8,.2,1) both}
+h1 span+span{animation-delay:.18s;background:var(--gr);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
+h1{text-shadow:none}
+.lema{font:800 clamp(1.5rem,3vw,2.3rem)/1.1 'Big Shoulders Display',Impact,sans-serif;animation:sube .8s .4s both}
+@keyframes sube{from{opacity:0;transform:translateY(50px) skewY(4deg)}}
+#filosofia{background:var(--c)}
+#entrenos{background:var(--n)}
+#galeria{background:#2b333c}
+#contacto{background:#1d2127;color:var(--w)}
+#contacto .btn{background:var(--gr);color:#111}
+h2::after{content:"";display:block;width:3.2em;max-width:100%;height:.1em;margin-top:.2em;border-radius:9px;background:var(--gr);transform-origin:left;transition:transform 1s .3s}
+h2.r{transform:translateY(45px) skewY(3deg)}h2.r.v{transform:none}
+h2.r:not(.v)::after{transform:scaleX(0)}
+.ola{position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:clamp(55px,9vw,120px);overflow:hidden;pointer-events:none}
+.ola svg{width:200%;height:100%;animation:corre 38s linear infinite;animation-play-state:paused}
+.ola.on svg{animation-play-state:running}
+.ola .eco{position:absolute;inset:0;opacity:.45;animation-duration:55s;animation-direction:reverse}
+.ola.inv{transform:scaleX(-1)}
+@keyframes corre{to{transform:translateX(-50%)}}
+.disco{position:absolute;z-index:3;width:clamp(80px,13vw,180px);aspect-ratio:1;top:-70px;right:7vw;border-radius:50%;background:var(--gr);-webkit-mask:radial-gradient(circle,transparent 30%,#000 31% 44%,transparent 45% 54%,#000 55% 70%,transparent 71%);mask:radial-gradient(circle,transparent 30%,#000 31% 44%,transparent 45% 54%,#000 55% 70%,transparent 71%);pointer-events:none;translate:0 var(--p,0)}
+.pend{border:0;border-radius:40px 8px;background:linear-gradient(var(--c),var(--c)) padding-box,var(--gr) border-box;border:2px solid transparent;transition:opacity .6s,transform .6s,box-shadow .3s}
+.pend:hover{box-shadow:0 20px 50px #0007}
+.val summary::after{content:"+";float:right;color:var(--o);transition:rotate .3s}
+.val[open] summary::after{rotate:45deg}
+.val[open] p{animation:sube .5s}
+.foto{border-radius:36px 6px;transition:transform .3s,filter .3s,box-shadow .3s,border-radius .4s}
+.foto:nth-child(even){border-radius:6px 36px;margin-top:2rem}
+.foto:hover,.foto:focus-visible{transform:translateY(-10px);border-radius:12px;box-shadow:0 6px 0 #f2622a,0 22px 40px #0008}
+footer{position:relative;z-index:2}
+@media(max-width:700px){section{padding-block:4.5rem 6rem}.hero::after{width:62vw;right:-22vw;top:3%;opacity:.5}.sec{margin:1rem 0 0;display:block}.foto:nth-child(even){margin-top:0}}
+@media(prefers-reduced-motion:reduce){h2.r{transform:none}h2.r:not(.v)::after{transform:none}.hero::before,.hero::after,.disco{translate:none;rotate:none}}
+
+/* revisión final */
+section,header,footer{padding-inline:max(5vw,calc((100% - 1320px)/2))}
+.hero{min-height:calc(100svh - 110px);padding-block:2.5rem 6rem;gap:1.2rem}
+h1{font-size:clamp(3rem,min(11vw,17vh),10rem)}
+.barra{order:2;height:clamp(100px,18vh,155px)}
+.hero::after{width:min(32vw,58vh,470px);right:5vw;top:12%}
+h2{font-size:clamp(2.4rem,min(11vw,8vw + 1rem),5.5rem)}
+.gal{grid-template-columns:repeat(2,1fr)}
+.foto{min-width:0;padding:.5rem;text-shadow:0 2px 8px #000}
+#menu{min-width:48px;min-height:44px;cursor:pointer}
+.sec{padding:.6rem 0}summary::-webkit-details-marker{display:none}
+.btn{cursor:pointer}.btn:hover{box-shadow:none}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:-7px}
+@media(min-width:900px){
+ .gal{grid-template-columns:repeat(4,1fr)}
+ #filosofia,#entrenos,#contacto{display:grid;grid-template-columns:5fr 7fr;column-gap:4vw;align-content:start;align-items:start}
+ #filosofia>h2,#entrenos>h2,#contacto>h2{grid-column:1;grid-row:1/span 6}
+ #filosofia>:not(h2,.ola),#entrenos>.pend,#contacto>p,#contacto>.btn{grid-column:2}
+ #contacto>.btn{justify-self:start}
+ .pend{padding:3rem}.pend h3{font-size:2.2rem;margin-bottom:.8rem}
+ #contacto>p{font-size:1.25rem}
+}
+@media(max-width:899px){.hero::after{width:min(60vw,360px);right:-18vw;top:2%;opacity:.35}}
+@media(max-width:700px){section{padding-block:4.5rem 6rem}.hero{padding-block:2rem 4rem;min-height:0}nav a{padding:.7rem 0}.ola .eco{display:none}.disco{width:70px;top:-38px}}
+@media(max-width:420px){#entrenos h2{font-size:10.5vw}}
+@media(min-width:900px){#entrenos h2{font-size:clamp(2.4rem,4.6vw,4.8rem)}}
+@media(max-width:420px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.foto{font-size:1.35rem}.val summary{font-size:1.7rem}}
+.disco{z-index:1}
+@media(min-width:900px){#filosofia>h2,#contacto>h2{font-size:clamp(2.4rem,4.6vw,4.8rem)}}
+</style><noscript><style>.r,h2.r{opacity:1;transform:none}h2.r:not(.v)::after{transform:none}</style></noscript>
+</head>
+<body>
+<div class="aviso">Demostración comercial no oficial. No es la web de XF7 Xavi Fitness.</div>
+<header>
+<a class="logo" href="#inicio">XF7</a>
+<button id="menu" aria-expanded="false">Menú</button>
+<nav><a href="#filosofia">Filosofía</a><a href="#entrenos">Entrenamientos</a><a href="#galeria">Galería</a><a href="#contacto">Contacto</a></nav>
+</header>
+<main>
+<section class="hero" id="inicio">
+<h1><span>Aquí se viene</span> <span>a levantar.</span></h1>
+<p class="lema">Y entre todos, pesa menos.</p>
+<div class="barra" aria-hidden="true">
+<i class="d k" style="--h:70px;--x:-30vw;--t:.5s"></i><i class="d k" style="--h:105px;--x:-30vw;--t:.3s"></i><i class="d" style="--h:145px;--x:-30vw;--t:.1s"></i><i class="eje"></i><i class="d" style="--h:145px;--x:30vw;--t:.1s"></i><i class="d k" style="--h:105px;--x:30vw;--t:.3s"></i><i class="d k" style="--h:70px;--x:30vw;--t:.5s"></i>
+</div>
+<p><strong>XF7 Xavi Fitness</strong>, gimnasio en Viladecans.</p>
+<div><a class="btn" href="#contacto">Cómo encontrarnos</a><a class="sec" href="#galeria">Ver la galería</a></div>
+</section>
+
+<section class="filo" id="filosofia">
+<h2 class="r">La disciplina<br>se entrena</h2>
+<details class="val" open><summary>Fuerza</summary><p>Cada repetición bien hecha cuenta más que una con prisas.</p></details>
+<details class="val"><summary>Constancia</summary><p>El progreso llega volviendo, también los días sin ganas.</p></details>
+<details class="val"><summary>Compañerismo</summary><p>Se entrena mejor cuando alguien te anima a acabar la serie.</p></details>
+<p class="nota">Textos propuestos para la demo. Pendientes de que el gimnasio confirme su filosofía.</p>
+</section>
+
+<section id="entrenos">
+<h2 class="r">Entrenamientos</h2>
+<div class="pend r"><h3>Espacio reservado para vuestras modalidades</h3><p>Aquí irá cada entrenamiento con su descripción, horario y entrenador, cuando XF7 facilite la información.</p></div>
+</section>
+
+<section class="filo" id="galeria">
+<h2 class="r">Dentro de XF7</h2>
+<div class="gal">
+<button class="foto">Foto: la sala</button>
+<button class="foto">Foto: el entreno</button>
+<button class="foto">Foto: el equipo</button>
+<button class="foto">Foto: la comunidad</button>
+</div>
+<p class="nota">Huecos provisionales, sin fotos de otros gimnasios. Toca uno para probar una foto propia: se ve solo en este dispositivo y desaparece al recargar.</p>
+</section>
+
+<section class="contacto" id="contacto">
+<h2 class="r">Ven a Viladecans</h2>
+<p><strong>XF7 Xavi Fitness</strong><br>Carrer de Joan Fiveller, 53, 08840 Viladecans (Barcelona)<br><small>Dirección por confirmar: otro directorio indica Carrer de Sant Marià, 72.</small></p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=XF7+Xavi+Fitness+Viladecans">Buscar en Google Maps</a>
+</section>
+</main>
+<footer>Propuesta de diseño no oficial. Datos pendientes de validación por el negocio.</footer>
+
+<dialog aria-label="Vista de foto">
+<h3></h3><img alt="" hidden>
+<p><input type="file" accept="image/*" aria-label="Elegir una foto"></p>
+<form method="dialog"><button class="btn">Cerrar</button></form>
+</dialog>
+<script>
+const $=s=>document.querySelector(s),nav=$('nav'),menu=$('#menu'),dlg=$('dialog'),img=$('dialog img'),input=$('input');
+const cerrarMenu=()=>{nav.classList.remove('on');menu.setAttribute('aria-expanded','false')};
+menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('on'));
+nav.onclick=cerrarMenu;
+let actual;
+document.querySelectorAll('.foto').forEach(b=>b.onclick=()=>{
+  actual=b;input.value='';$('dialog h3').textContent=b.textContent;
+  img.hidden=!b.dataset.src;if(b.dataset.src)img.src=b.dataset.src;
+  dlg.showModal();
+});
+input.onchange=()=>{
+  const f=input.files[0];if(!f||!f.type.startsWith('image/'))return;
+  const url=URL.createObjectURL(f);
+  if(actual.dataset.src)URL.revokeObjectURL(actual.dataset.src);
+  actual.dataset.src=img.src=url;img.hidden=false;img.alt=actual.textContent;
+  actual.style.backgroundImage=`url(${url})`;
+};
+if('IntersectionObserver'in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}}));
+  document.querySelectorAll('.r').forEach(e=>io.observe(e));
+}else document.querySelectorAll('.r').forEach(e=>e.classList.add('v'));
+
+const P='M0 60C200 20 420 10 660 58S1240 100 1440 60C1640 20 1860 10 2100 58S2680 100 2880 60';
+document.querySelectorAll('section:not(.hero)').forEach((sec,i)=>{
+  const col=getComputedStyle(sec).backgroundColor;
+  const svg=(cls,linea)=>`<svg class="${cls}" viewBox="0 0 2880 130" preserveAspectRatio="none"><path d="${P}V130H0Z" fill="${col}"/>${linea?`<path d="${P}" fill="none" stroke="url(#g${i})" stroke-width="3" vector-effect="non-scaling-stroke"/>`:''}</svg>`;
+  const o=document.createElement('div');
+  o.className='ola'+(i%2?' inv':'');o.setAttribute('aria-hidden','true');
+  o.innerHTML=`<svg width="0" height="0" style="position:absolute"><linearGradient id="g${i}" gradientUnits="userSpaceOnUse" x1="0" x2="720" spreadMethod="reflect"><stop stop-color="#ff8a1f"/><stop offset=".55" stop-color="#d93a36"/><stop offset="1" stop-color="#ff8a1f" stop-opacity=".15"/></linearGradient></svg>`+svg('eco')+svg('',true);
+  sec.prepend(o);
+  if('IntersectionObserver'in window)new IntersectionObserver(([e])=>o.classList.toggle('on',e.isIntersecting)).observe(o);
+});
+const discos=['#entrenos','#contacto'].map(id=>{const d=document.createElement('i');d.className='disco';d.setAttribute('aria-hidden','true');$(id).append(d);return d});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  let espera;
+  const mover=()=>{espera=0;
+    $('.hero').style.setProperty('--s',Math.min(scrollY,900));
+    discos.forEach(d=>{const t=d.parentElement.getBoundingClientRect().top,v=Math.max(-40,Math.min(40,t*.08));d.style.setProperty('--p',v+'px');d.style.rotate=t*.12+'deg'});
+  };
+  addEventListener('scroll',()=>{espera=espera||requestAnimationFrame(mover)},{passive:true});mover();
+}
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('on')){cerrarMenu();menu.focus()}});
+addEventListener('click',e=>{if(!e.target.closest('header'))cerrarMenu()});
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+</script>
+</body>
+</html>
